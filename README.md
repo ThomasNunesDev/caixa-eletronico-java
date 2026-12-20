@@ -32,24 +32,6 @@ Saque realizado! Cédulas entregues:
 1 x R$ 5
 ```
 
-## Como executar
-
-**Pré-requisito:** Java JDK 11 ou superior instalado.
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-cd NOME-DO-REPOSITORIO
-
-# 2. Compile
-javac CaixaEletronico.java
-
-# 3. Execute
-java CaixaEletronico
-```
-
-Também é possível abrir o projeto no VS Code e executar pelo botão **Run**.
-
 **Senha padrão:** `1234`
 
 ## Regras de negócio
