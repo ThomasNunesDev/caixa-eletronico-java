@@ -8,7 +8,7 @@ public class CaixaEletronico {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         
-        final int SENHA_CORRETA = 321;
+        final int SENHA_CORRETA = 4321;
         final int LIMITE_SAQUE = 1000;
 
         int saldo = 0;
