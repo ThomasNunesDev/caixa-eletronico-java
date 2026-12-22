@@ -127,6 +127,13 @@ public class CaixaEletronico {
                         System.out.println("Opção inválida");
                         break;
                 }
+
+                if (opcao != 0){
+                    System.out.println("\nPressione Enter para voltar ao menu");
+                    sc.nextLine();
+                    sc.nextLine();
+                }
+                
             } while(opcao != 0);
 
             sc.close();
