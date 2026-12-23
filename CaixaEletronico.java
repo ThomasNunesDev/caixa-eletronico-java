@@ -20,6 +20,7 @@ public class CaixaEletronico {
         for(int tentativa = 1; tentativa <= 3; tentativa++) {
             System.out.println("Digite a senha: ");
             System.out.println("(tentativa" + tentativa + " de 3)");
+
             int senha = sc.nextInt();
 
             if(senha == SENHA_CORRETA){
@@ -139,6 +140,4 @@ public class CaixaEletronico {
             sc.close();
     
     }
-
-    
 }
