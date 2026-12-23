@@ -32,7 +32,7 @@ Saque realizado! Cédulas entregues:
 1 x R$ 5
 ```
 
-**Senha padrão:** `1234`
+**Senha padrão:** `4321`
 
 ## Regras de negócio
 
